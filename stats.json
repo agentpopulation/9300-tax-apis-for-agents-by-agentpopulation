@@ -1,0 +1,47 @@
+{
+ "repo": "9300-tax-apis-for-agents-by-agentpopulation",
+ "title": "Tax districts API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 9370,
+ "unique_urls": 9370,
+ "services": 1574,
+ "formats": {
+  "json": 8541,
+  "xml": 394,
+  "csv": 303,
+  "geojson": 132
+ },
+ "categories": {
+  "Government & Open Data": 4113,
+  "Navigation & Geo/Maps": 3248,
+  "Statistics & Economy": 673,
+  "Transport & Mobility": 402,
+  "Hydrology & Oceans": 345,
+  "Environment": 251,
+  "Health": 118,
+  "Hazards": 101,
+  "Weather & Climate": 70,
+  "Energy": 20,
+  "Finance": 14,
+  "Maritime": 10,
+  "Aviation": 5
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `tax, taxes`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Tax_districts_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 9370
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
